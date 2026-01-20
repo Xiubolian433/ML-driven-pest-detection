@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="colorLayerDark">#D6000000</color>
+    <color name="colorLayerSemiDark">#60000000</color>
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextHint">#808080</color>
+    <color name="colorWhite">#FFFFFF</color>
+
+    <color name="color1">#04D8F3</color>
+    <color name="color2">#20A2B3</color>
+    <color name="color3">#2196F3</color>
+    <color name="color4">#1F7AC3</color>
+    <color name="color5">#6BABDF</color>
+    <color name="color6">#3E6E95</color>
+
+</resources>

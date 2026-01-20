@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string-array name="area">
+            <item>Area A</item>
+            <item>Area B</item>
+            <item>Area D</item>
+            <item>Area A</item>
+        </string-array>
+
+
+
+</resources>

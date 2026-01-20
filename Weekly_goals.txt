@@ -1,0 +1,48 @@
+09/06/2022 - 09/13/2022 
+1. UI design and SQLite database: User sign up and sign in
+2. YOLOv5 object detection for multiple images -- update to the intergration code folder
+3. Database: how to link users' login in info to the data collected by them
+
+
+09/13/2022 - 09/20/2022
+1. Integrate GPS with YOLOV5 (Congliang or Shuhao)
+2. (Congliang): find some papers about spatial interpolation for pests, and upload the paper to spatial interpolation folder
+
+
+
+09/29/2022:
+1. integrate User login in with YOLOv5    ------   and write a detailed summary
+2. integrate GPS with pest detection results for each leaf
+3. Spatial intepolation using Arcgis runtime API (Congliang)
+
+10/10/2022
+1.Start to design database to store data information. 
+2.Learning how to connect MySQL database and Android Studio.
+
+
+10/20/2022
+1. Design database tables
+
+10/27/2022
+1.Combine the GPS module with the main module, so that the model can acquire and generate GPS information while detecting, and store the acquired GPS information into the database.
+
+11/10/2022
+1.Design the follow-up interface. Carry out GUI 3, 4, 5, 6, 7 design work.
+2.further improve the related design of the database. connect three tables
+
+11/15/2022
+Optimized the overall structure of the project, deleted the Userlogging module, merged the login registration interface and GUI 3, 4, 5 interface with the YOLOv 5 interface, optimized the overall structure of the project, and improved the overall operating efficiency of the project code.
+
+
+11/18/2022
+1. make a note to show where we need to change for different MySQL databases (Lab database vs laptop database)
+2.Keep developing GUI6 and GUI7
+
+11/27/2022 -12/2/2022
+1. Design GUI6 succesfully. Using MPAndroid Chart repostiry to implement Bar Chart, Pie Chart and Radar Chart.
+2. Implement function of sending Email from Android Emulator to Outlook
+
+12/20
+1. Update the UI for GUIs based on the Ruby Microgrant Pitch Competition (GUI4 needs to be improved)
+2. Testing the app on three different smartphones
+

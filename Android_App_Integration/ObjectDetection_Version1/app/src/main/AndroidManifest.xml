@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="org.pytorch.demo.objectdetection">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+
+    <meta-data
+        android:name="com.google.android.gms.ads.APPLICATION_ID"
+        android:value="***********" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        tools:replace="android:theme"
+        android:theme="@style/Theme.UserLogin">
+
+        <activity android:name=".Activity_GUI2"/>
+        <activity android:name=".Activity_GUI3"/>
+        <activity android:name=".Activity_GUI5"/>
+        <activity android:name=".MainActivity"/>
+        <activity android:name=".SignUpActivity"/>
+        <activity android:name=".chart.ChartMainActivity"/>
+        <activity android:name=".chart.BarChartActivity"/>
+        <activity android:name=".chart.PieChartActivity"/>
+
+        <activity android:name=".UserloggingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ObjectDetectionActivity"
+            android:configChanges="orientation">
+        </activity>
+    </application>
+
+</manifest>

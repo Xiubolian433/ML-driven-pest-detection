@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">YOLOv5</string>
+    <string name="image_view">Image View</string>
+    <string name="detect">Detect</string>
+    <string name="run_model">Running the model...</string>
+    <string name="restart">Restart</string>
+    <string name="select">Select</string>
+    <string name="live">Live</string>
+    <string name="save">save</string>
+    <string name="Classes">Classes</string>
+    <string name="Total_number">Total number</string>
+    <string name="classes_value">classes value</string>
+    <string name="number_value">number value</string>
+    <string name="field_name">Field</string>
+    <string name="Date">Date</string>
+    <string name="state">State</string>
+    <string name="city">City</string>
+    <string name="City_zipcode">zipcode</string>
+
+    <string name="tag_line">Intelligent pest control</string>
+    <string name="Welcome">Welcome</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot_password</string>
+    <string name="create_account">create_account</string>
+    <string name="confirmPassword">ConfirmPassword</string>
+    <string name="signup">SignUp</string>
+    <string name="back">Back</string>
+    <string name="bar_chart">Bar Chart</string>
+    <string name="pie_chart" >Pie Chart</string>
+    <string name="Geo_Map" >Geo Map</string>
+
+    <string name="tssm">TSSM</string>
+    <string name="tssm_egg">TSSM_Egg</string>
+    <string name="persimilis">Persimilis</string>
+    <string name="californicus">Californicus</string>
+    <string name="predatory_mite_eggs">Predatory_Mite_Eggs</string>
+
+</resources>

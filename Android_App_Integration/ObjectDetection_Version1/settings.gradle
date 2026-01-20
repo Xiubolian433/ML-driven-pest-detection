@@ -1,0 +1,8 @@
+
+
+rootProject.name = "ObjectDetection"
+include ':app'
+include ':gps_location'
+include ':MySQLDatabase'
+
+include ':viewshed-geoprocessing'

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src = "@drawable/field"
+        android:scaleType="centerCrop"/>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <Toolbar
+            android:id="@+id/tool_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="?attr/actionBarSize">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:src="@drawable/gui3_5_ic_baseline_arrow_back" />
+            <TextView
+                android:layout_width="200dp"
+                android:layout_height="match_parent"
+                android:textStyle= "bold"
+                android:textColor="@color/colorLayerDark"
+                android:layout_marginStart="10dp"
+                android:text="DATA ANALYZE"
+                android:textSize="20dp"></TextView>
+
+
+        </Toolbar>
+
+
+    </FrameLayout>
+
+    <EditText
+        android:id="@+id/Read_Field"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:background="@drawable/primary_button_background"
+        android:gravity="center"
+        android:hint="Field"
+        android:textSize="25dp"
+        android:singleLine="true"
+        android:textColorHint="@color/colorWhite"
+        android:textColor="@color/colorWhite"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.126" />
+    <View
+        android:id="@+id/viewDividerForField"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/Read_Field"/>
+
+    <Button
+        android:id="@+id/Read_date"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:hint="@string/Date"
+        android:textSize="25dp"
+        android:textColorHint="@color/colorWhite"
+        android:textColor="@color/colorWhite"
+        android:singleLine="true"
+        android:background="@drawable/primary_button_background"
+        android:gravity="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Read_Field"
+        app:layout_constraintVertical_bias="0.12" />
+
+    <View
+        android:id="@+id/viewDividerForDate"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/Read_date"/>
+
+    <EditText
+        android:id="@+id/Read_state"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:hint="@string/state"
+        android:textSize="25dp"
+        android:textColorHint="@color/colorWhite"
+        android:textColor="@color/colorWhite"
+        android:singleLine="true"
+        android:background="@drawable/primary_button_background"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Read_date"
+        app:layout_constraintVertical_bias="0.13" />
+    <View
+        android:id="@+id/viewDividerForState"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/Read_state"/>
+
+    <EditText
+        android:id="@+id/Read_city"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:hint="@string/city"
+        android:textSize="25dp"
+        android:textColorHint="@color/colorWhite"
+        android:textColor="@color/colorWhite"
+        android:singleLine="true"
+        android:background="@drawable/primary_button_background"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Read_state"
+        app:layout_constraintVertical_bias="0.2" />
+    <View
+        android:id="@+id/viewDividerForCity"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/Read_city"/>
+
+    <EditText
+        android:id="@+id/Read_zipcode"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:hint="@string/City_zipcode"
+        android:textSize="25dp"
+        android:textColorHint="@color/colorWhite"
+        android:textColor="@color/colorWhite"
+        android:singleLine="true"
+        android:background="@drawable/primary_button_background"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Read_city"
+        app:layout_constraintVertical_bias="0.27" />
+    <View
+        android:id="@+id/viewDividerForZipcode"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/Read_zipcode"/>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="150dp"
+        android:layout_height="55dp"
+        android:text="Confirm"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimary"
+        android:textSize="15dp"
+        android:background="@drawable/gui3_5_edittext_border"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Read_zipcode"
+        app:layout_constraintVertical_bias="0.475" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
